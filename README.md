@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Abdullah 👋
 
-<!--
-**abs-codes9/abs-codes9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity undergraduate at Dawood University of Engineering & Technology (DUET), Karachi.
+I'm focused on **digital forensics, reverse engineering and cryptography**.
 
-Here are some ideas to get you started:
+## What I'm working on
+- 🔬 **Malware analysis reports**: static and dynamic analysis of public samples in an isolated lab (coming soon)
+- 🗂️ **DFIR case files**: forensic timelines from disk and memory images (coming soon)
+- 🔐 **PQC secure messenger**: rebuilding my post-quantum (ML-KEM / ML-DSA) messenger with an authenticated handshake and a corrected benchmark
+- 🎓 **Final Year Project, NetTrace**: privacy-preserving cross-institution mule account detection for Raast (simulation study)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools I use
+Ghidra · Wireshark · Autopsy · Python · x86 assembly
+
+## Certifications
+- Digital Forensic & Cyber Security, NAVTTC (Grade A+)
+- ISC2 Security Principles (Coursera)
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/muhammad-abdullah-shahzad-3a8789324) · 285abdullahsh@gmail.com
+
+*Currently looking for SOC / DFIR / security analyst opportunities.*
